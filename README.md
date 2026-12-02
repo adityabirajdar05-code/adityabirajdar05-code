@@ -6,8 +6,8 @@
 
 ### 🌐 Connect with me
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![GitHub](https://shields.io)](https://github.com)
+[![LinkedIn](https://shields.io)]([https://linkedin.com](https://www.linkedin.com/in/aditya-birajdar-6433a82a0/))
+[![GitHub](https://shields.io)]([https://github.com](https://github.com/adityabirajdar05-code))
 
 ---
 
@@ -17,7 +17,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" />
+    <img src="[https://skillicons.dev](https://skillicons.dev/icons?i=java,python,javascript,html,css)" />
   </a>
 </p>
 
@@ -25,7 +25,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" />
+    <img src="[https://skillicons.dev](https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker)" />
   </a>
 </p>
 
