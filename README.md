@@ -6,8 +6,8 @@
 
 ### 🌐 Connect with me
 
-[![LinkedIn](https://shields.io)]([https://linkedin.com](https://www.linkedin.com/in/aditya-birajdar-6433a82a0/))
-[![GitHub](https://shields.io)]([https://github.com](https://github.com/adityabirajdar05-code))
+[![LinkedIn](https://shields.io)]([https://linkedin.com])
+[![GitHub](https://shields.io)]([https://github.com])
 
 ---
 
