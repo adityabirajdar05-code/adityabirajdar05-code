@@ -17,7 +17,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="[https://skillicons.dev](https://skillicons.dev/icons?i=java,python,javascript,html,css)" />
+    <img src="https://skillicons.dev/icons?i=java,python,javascript,html,css" />
   </a>
 </p>
 
@@ -25,7 +25,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="[https://skillicons.dev](https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker)" />
+    <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker" />
   </a>
 </p>
 
