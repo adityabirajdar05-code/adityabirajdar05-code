@@ -1,5 +1,36 @@
 ## Hi there 👋
 
+💻 B.Voc CSE | Java & Software Developer & Tester | Passionate about DSA, Projects, and Problem-Solving |
+
+---
+
+### 🌐 Connect with me
+
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![GitHub](https://shields.io)](https://github.com)
+
+---
+
+### 🚀 Skills & Tools
+
+**Programming & Web Development**
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" />
+  </a>
+</p>
+
+**Databases & DevOps Tools**
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" />
+  </a>
+</p>
+
+---
+
 <!--
 **adityabirajdar05-code/adityabirajdar05-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
